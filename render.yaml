@@ -1,0 +1,24 @@
+# Render Blueprint — sitio estático (Vite + React Router).
+# Render → New → Blueprint → elige el repositorio; lee este archivo solo.
+services:
+  - type: web
+    runtime: static
+    name: portafolio-valeria
+    buildCommand: npm ci && npm run build
+    staticPublishPath: dist
+    envVars:
+      - key: NODE_VERSION
+        value: 22
+    routes:
+      # React Router: /portafolio y cualquier otra ruta cargan la app
+      - type: rewrite
+        source: /*
+        destination: /index.html
+    headers:
+      # versión de prueba: que los buscadores no la indexen
+      - path: /*
+        name: X-Robots-Tag
+        value: noindex, nofollow
+      - path: /assets/*
+        name: Cache-Control
+        value: public, max-age=31536000, immutable

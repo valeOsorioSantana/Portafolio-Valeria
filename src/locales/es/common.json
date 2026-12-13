@@ -1,0 +1,37 @@
+{
+  "back": "Volver al escritorio",
+  "nav": {
+    "inicio": "Inicio",
+    "sobre-mi": "Sobre mí",
+    "proyectos": "Proyectos",
+    "habilidades": "Stack",
+    "soft-skills": "Soft skills",
+    "experiencia": "Experiencia",
+    "faq": "FAQ",
+    "contacto": "Contacto"
+  },
+  "whatsapp": {
+    "label": "Escríbeme por WhatsApp",
+    "text": "Hola Valeria, vi tu portafolio y me gustaría hablar contigo."
+  },
+  "language": { "switchTo": "EN", "label": "Idioma" },
+  "footer": {
+    "tagline": "Desarrolladora Backend y Full Stack. Construyo aplicaciones de punta a punta: APIs seguras, interfaces claras y despliegue.",
+    "location": "Medellín, Colombia · Remoto o presencial",
+    "quick": "Enlaces rápidos",
+    "contact": "Contacto",
+    "email": "Correo",
+    "cv": "Descargar CV",
+    "rights": "Todos los derechos reservados."
+  },
+  "a11y": {
+    "open": "Accesibilidad",
+    "smaller": "A−",
+    "larger": "A+",
+    "contrast": "Contraste",
+    "noMotion": "Sin animaciones",
+    "top": "Volver arriba",
+    "close": "Cerrar"
+  },
+  "notFound": { "title": "Página no encontrada", "cta": "Volver al inicio" }
+}

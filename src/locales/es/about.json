@@ -1,0 +1,18 @@
+{
+  "eyebrow": "01 · SOBRE MÍ",
+  "title": "Código limpio, productos que se usan.",
+  "p1": "Soy tecnóloga en Análisis y Desarrollo de Software (SENA) y me dedico al desarrollo backend con enfoque full stack. Construyo aplicaciones desde cero con arquitectura hexagonal y en capas, seguridad con JWT y modelado relacional pensado para mantenerse en el tiempo.",
+  "p2": "He trabajado con Java, Node.js y Python, e integrado APIs como Meta, YouTube, Canva y Wompi. Me muevo bien en equipos multidisciplinarios y busco un lugar donde aportar y seguir aprendiendo con retos reales.",
+  "role": "Backend & Full Stack Developer",
+  "photoAlt": "Retrato de Valeria Osorio",
+  "facts": {
+    "location": "Ubicación",
+    "locationValue": "Medellín, Colombia",
+    "focus": "Enfoque",
+    "focusValue": "Backend · Full Stack",
+    "stack": "Stack principal",
+    "stackValue": "Java · Node.js · Python · React",
+    "availability": "Disponibilidad",
+    "availabilityValue": "Remoto / Internacional / Presencial"
+  }
+}

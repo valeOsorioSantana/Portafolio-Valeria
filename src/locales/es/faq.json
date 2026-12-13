@@ -1,0 +1,26 @@
+{
+  "eyebrow": "07 · FAQ",
+  "title": "Preguntas frecuentes",
+  "items": [
+    {
+      "q": "¿Estás disponible para nuevos proyectos?",
+      "a": "Sí. Busco una posición backend o full stack, idealmente en un equipo que valore el talento junior con muchas ganas de aprender, o proyectos freelance puntuales."
+    },
+    {
+      "q": "¿Trabajas en remoto?",
+      "a": "Sí: en remoto, a nivel internacional, o de forma presencial en Medellín, Colombia."
+    },
+    {
+      "q": "¿Qué tecnologías usas?",
+      "a": "Java con Spring Boot, Node.js con TypeScript, y Python con Django y FastAPI en el backend; React y Astro en el frontend; PostgreSQL, MongoDB y Redis; Docker, Nginx y GitHub Actions para desplegar."
+    },
+    {
+      "q": "¿Cómo trabajas en equipo?",
+      "a": "Trabajo en proyectos con metodología Scrum y uso Git para el control de versiones y el trabajo en equipo. Colaboro con áreas técnicas y funcionales, documento lo que entrego (Swagger, manuales y diagramas de flujo) y pruebo cada endpoint y función con pruebas unitarias."
+    },
+    {
+      "q": "¿Qué nivel de inglés tienes?",
+      "a": "B1 (Marco Común Europeo). Leo documentación técnica sin problema y sigo mejorando la conversación."
+    }
+  ]
+}

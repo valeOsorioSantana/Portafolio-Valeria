@@ -1,0 +1,210 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: #0a0615;
+  --tx: #efe9fb;
+  --mu: #a79bc4;
+  --ln: rgba(255, 255, 255, 0.09);
+  --ac: #b78bfa;
+  --ac2: #8b5cf6;
+  --ac3: #e879f9;
+  --card: rgba(255, 255, 255, 0.03);
+  /* HUD 3D */
+  --cy: #22d3ee;
+  --pn: rgba(10, 18, 36, 0.72);
+  --pn-ln: rgba(34, 211, 238, 0.28);
+}
+
+* {
+  box-sizing: border-box;
+}
+html,
+body,
+#root {
+  height: 100%;
+}
+body {
+  margin: 0;
+  background: #050914;
+  color: var(--tx);
+  font-family: 'Space Grotesk', system-ui, sans-serif;
+  overflow: hidden;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* ---- Sitio ---- */
+.site {
+  --bg: #0a0615;
+  background: var(--bg);
+  color: var(--tx);
+  scroll-behavior: smooth;
+}
+.site.hc {
+  --bg: #000;
+  --tx: #fff;
+  --mu: #dfe5f2;
+  --ln: rgba(255, 255, 255, 0.4);
+  --card: rgba(255, 255, 255, 0.08);
+}
+.site.rm,
+.site.rm * {
+  animation: none !important;
+  transition: none !important;
+  scroll-behavior: auto !important;
+}
+
+.grad-text {
+  background: linear-gradient(90deg, var(--ac), var(--ac2) 60%, var(--ac3));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+.tok-comment {
+  color: #6b7a99;
+}
+.tok-keyword {
+  color: #c4a8ff;
+}
+.tok-func {
+  color: #e9d5ff;
+}
+.tok-success {
+  color: #86efac;
+}
+
+/* HUD 3D */
+.hud-panel {
+  background: var(--pn);
+  border: 1px solid var(--pn-ln);
+  border-radius: 14px;
+  backdrop-filter: blur(10px);
+}
+.hud-btn {
+  font:
+    600 12px 'JetBrains Mono',
+    monospace;
+  color: #8a98b3;
+  background: transparent;
+  border: 0;
+  padding: 8px 12px;
+  border-radius: 9px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+.hud-btn:hover {
+  color: #e6edf7;
+}
+.hud-btn.on-violet {
+  background: #8b5cf6;
+  color: #fff;
+}
+.hud-btn.on-cyan {
+  background: rgba(34, 211, 238, 0.16);
+  color: var(--cy);
+  box-shadow: inset 0 0 0 1px var(--pn-ln);
+}
+
+/* Radar */
+.radar .ring {
+  fill: none;
+  stroke: rgba(255, 255, 255, 0.08);
+}
+.radar .ax {
+  stroke: rgba(255, 255, 255, 0.07);
+}
+.radar .poly {
+  fill: rgba(139, 92, 246, 0.32);
+  stroke: var(--ac);
+  stroke-width: 2;
+}
+.radar .pt {
+  fill: #140b28;
+  stroke: var(--ac3);
+  stroke-width: 2.5;
+  transition: r 0.2s;
+  cursor: pointer;
+}
+.radar .bubble {
+  fill: var(--ac3);
+}
+.radar .bubble-t {
+  font:
+    700 15px 'Space Grotesk',
+    sans-serif;
+  fill: #1a0b2e;
+}
+.radar .pt:focus {
+  outline: none;
+}
+.radar .pt:focus-visible {
+  outline: none;
+  stroke: #fff;
+}
+.radar .pt.hl {
+  r: 11;
+  fill: var(--ac3);
+}
+.radar text {
+  font:
+    600 14px 'Space Grotesk',
+    sans-serif;
+  fill: #e9d5ff;
+}
+
+/* Pines del HUD 3D */
+.pin {
+  position: absolute;
+  left: 0;
+  top: 0;
+  pointer-events: auto;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  transform: translate(-14px, -14px);
+  will-change: transform;
+}
+.pin i {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  font:
+    600 11px 'JetBrains Mono',
+    monospace;
+  font-style: normal;
+  color: #04122b;
+  background: var(--cy);
+  box-shadow: 0 0 0 0 rgba(34, 211, 238, 0.6);
+  animation: pulse3d 2s infinite;
+}
+.pin span {
+  font:
+    600 11px 'JetBrains Mono',
+    monospace;
+  background: var(--pn);
+  border: 1px solid var(--pn-ln);
+  padding: 5px 9px;
+  border-radius: 8px;
+  white-space: nowrap;
+  opacity: 0;
+  transform: translateX(-6px);
+  transition: 0.2s;
+  pointer-events: none;
+}
+.pin[data-hv] span {
+  opacity: 1;
+  transform: none;
+}

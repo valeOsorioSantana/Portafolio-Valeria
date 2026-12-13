@@ -1,0 +1,17 @@
+{
+  "eyebrow": "08 · CONTACTO",
+  "title": "Hablemos",
+  "lead": "¿Tienes una vacante o un proyecto en mente? Escríbeme y te respondo pronto.",
+  "sendEmail": "Escribir por correo",
+  "call": "Llamar",
+  "form": {
+    "name": "Tu nombre",
+    "email": "Tu correo",
+    "message": "Cuéntame sobre tu proyecto",
+    "send": "Enviar por WhatsApp"
+  },
+  "status": {
+    "whatsapp": "Abriendo WhatsApp con tu mensaje listo. Solo falta pulsar enviar.",
+    "invalid": "Revisa tu nombre, un correo válido y el mensaje."
+  }
+}

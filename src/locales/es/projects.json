@@ -1,0 +1,101 @@
+{
+  "eyebrow": "02 · PROYECTOS",
+  "title": "Cosas que he construido",
+  "more": "Ver detalle →",
+  "filters": {
+    "all": "Todos",
+    "backend": "Backend",
+    "fullstack": "Full Stack",
+    "frontend": "Frontend",
+    "arq": "Arquitectura"
+  },
+  "modal": {
+    "context": "Contexto",
+    "did": "Qué hice",
+    "result": "Resultado",
+    "stack": "Tecnologías",
+    "viewShot": "Ampliar ⤢",
+    "repo": "Ver repositorio",
+    "repoBack": "Repositorio backend",
+    "repoFront": "Repositorio frontend",
+    "demo": "Ver demo",
+    "close": "Cerrar",
+    "shots": "Capturas"
+  },
+  "items": {
+    "aquicreamos": {
+      "title": "AquíCreamos · CRM y chatbot de WhatsApp",
+      "period": "06/2026 – 09/2026 · Freelance",
+      "summary": "Backend de un CRM de leads con tablero Kanban, chatbot de ventas conectado a WhatsApp e integraciones con Instagram, YouTube y Canva.",
+      "viz": "WhatsApp · Instagram · YouTube · Canva",
+      "context": "AquíCreamos e IAPixel Code necesitaban captar, organizar y atender clientes potenciales. Ambos funcionan sobre el mismo backend, cada uno como cliente (tenant) independiente.",
+      "did": [
+        "Desarrollé el backend del CRM y su tablero Kanban de leads, con segmentación, estadísticas y reportes.",
+        "Conecté el chatbot de ventas con IA a WhatsApp mediante Meta Cloud API, con envío masivo controlado por límites y baja de usuarios.",
+        "Integré Instagram y YouTube (OAuth) para capturar leads, programar publicaciones y medir campañas con enlaces cortos y UTM; y Canva (OAuth PKCE) para generar imágenes y certificados en PDF.",
+        "Reescribí el backend del portafolio de Node.js/SQLite a un módulo aislado en FastAPI sin afectar el sitio, y traduje el sitio a 3 idiomas (ES/EN/PT) sobre 3 dominios y 10 páginas de servicios."
+      ],
+      "result": "Probado de punta a punta con un número real de WhatsApp. Límite de 200 contactos por día (el gratuito de WhatsApp) respetado en envíos y chatbot. Estado: en pruebas y listo para tráfico real.",
+      "shots": ["Sitio público de AquíCreamos", "Sitio de IAPixel Code, otro cliente del mismo CRM"]
+    },
+    "xisti": {
+      "title": "Xisti · Plataforma tipo ride-hailing",
+      "period": "09/2025 – 03/2026 · Prácticas",
+      "summary": "Backend en tiempo real para solicitar y gestionar viajes: JWT, Redis, WebSockets y pagos con Wompi.",
+      "viz": "WebSockets · Redis · Wompi",
+      "context": "Plataforma de transporte similar a Uber o InDrive cuyo backend necesitaba orden, seguridad y comunicación en tiempo real.",
+      "did": [
+        "Reorganicé el backend existente a arquitectura por capas.",
+        "Desarrollé APIs REST para viajes, conductores y usuarios, con JWT (access y refresh tokens) y Redis para sesiones y datos temporales.",
+        "Implementé WebSockets para los estados de viaje entre conductores y pasajeros, y los probé con scripts antes de tener frontend.",
+        "Integré Wompi, correo y SMS, Cloudflare R2 para imágenes, Docker y pruebas con Jest."
+      ],
+      "result": "Backend listo para usuarios reales, construido en cerca de 6 meses y probado como demo. Diseñado con límites reales en mente (consultas diarias gratuitas de la base de datos y un tope de ~30.000 viajes concurrentes para cuidar la RAM).",
+      "shots": ["Sitio público de Xisti"]
+    },
+    "ticketlite": {
+      "title": "TicketLite · Gestión y venta de eventos",
+      "period": "02/2024 – 09/2025 · Proyecto académico y personal",
+      "summary": "Plataforma full stack de eventos con compra de entradas con QR, mapas interactivos y roles.",
+      "viz": "Spring Boot · PostGIS · JWT",
+      "context": "Plataforma para gestionar y vender eventos, con módulo administrativo y de usuarios finales.",
+      "did": [
+        "APIs REST con Java y Spring Boot en capas; autenticación y roles con JWT y Spring Security.",
+        "Modelado con PostgreSQL y PostGIS usando JPA/Hibernate.",
+        "Frontend de eventos, perfiles y compra de entradas con mapas interactivos.",
+        "Códigos QR, correos, almacenamiento externo de imágenes, documentación con Swagger y pruebas unitarias con Mockito."
+      ],
+      "result": "Desplegada en línea (frontend en GitHub Pages y backend en Render) y presentada a docentes, con pocos usuarios.",
+      "shots": ["Listado de eventos de TicketLite"]
+    },
+    "darkhusky": {
+      "title": "DarkHusky · Backend de marketplace",
+      "period": "02/2024 – 12/2025 · Freelance",
+      "summary": "Backend de comercio electrónico con arquitectura hexagonal (Ports & Adapters).",
+      "viz": "Ports & Adapters · Spring Boot",
+      "context": "Marketplace enfocado en comercio electrónico que necesitaba un backend modular y desacoplado.",
+      "did": [
+        "Backend desde cero con arquitectura hexagonal, APIs REST y lógica de catálogo y carrito.",
+        "Seguridad con JWT y Spring Security; PostgreSQL con JPA/Hibernate.",
+        "QR, correos y almacenamiento de imágenes en la nube; documentación con Swagger y pruebas con Mockito."
+      ],
+      "result": "Backend modular en desarrollo, con datos y usuarios de prueba: unos 3 modelos con endpoints de punta a punta y pruebas unitarias.",
+      "shots": ["Sitio de DarkHusky"]
+    },
+    "mad": {
+      "title": "MAD Soluciones Eléctricas · Landing page",
+      "period": "11/2026 – 12/2026 · Proyecto freelance",
+      "summary": "Página web para una empresa de servicios eléctricos de Medellín: rápida, segura y con despliegue automático.",
+      "viz": "Lighthouse móvil 91 · 100 · 100 · 100",
+      "context": "Una empresa de servicios eléctricos de Medellín necesitaba una página web para presentar sus servicios y que sus clientes la encontraran. Proyecto freelance real.",
+      "did": [
+        "Construí la página completa con React y TypeScript, organizada por funcionalidades para que sea fácil de mantener y ampliar.",
+        "Optimicé las imágenes para que la página cargue más rápido: la imagen principal pesa 77 % menos y el logo 96 % menos.",
+        "Empaqueté la página con Docker y Nginx, con medidas de seguridad como política de contenido estricta y límite de solicitudes.",
+        "Automaticé las revisiones y la publicación con GitHub Actions: cada cambio se prueba y se despliega en Cloudflare Pages. Desarrollado con ayuda de Claude Code."
+      ],
+      "result": "En la auditoría de Google Lighthouse para móvil obtuvo 91 en rendimiento y 100 en accesibilidad, buenas prácticas y SEO. La página pesa solo 322 KiB, no tiene saltos de diseño al cargar y tiene 17 pruebas automáticas.",
+      "shots": ["Landing page de MAD Soluciones Eléctricas"]
+    }
+  }
+}

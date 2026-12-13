@@ -1,0 +1,18 @@
+{
+  "eyebrow": "04 · STACK",
+  "title": "Stack y herramientas",
+  "groups": {
+    "frontend": {
+      "title": "Frontend",
+      "text": "Interfaces claras, accesibles y rápidas para la web."
+    },
+    "backend": {
+      "title": "Backend, APIs y arquitectura",
+      "text": "APIs REST seguras y servicios mantenibles en tres lenguajes."
+    },
+    "devops": {
+      "title": "Datos, DevOps y calidad",
+      "text": "Persistencia, contenedores, entrega continua y pruebas."
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "availability": "DISPONIBLE PARA NUEVOS RETOS",
+  "titleA": "Backend &",
+  "titleB": "Full Stack",
+  "titleC": "Developer",
+  "lead": "Construyo aplicaciones de punta a punta: APIs seguras con Java, Node.js y Python, interfaces con React y despliegue con Docker y CI/CD.",
+  "roles": ["Spring Boot & JWT", "Node.js & WebSockets", "FastAPI & React", "Docker & CI/CD"],
+  "ctaProjects": "Ver proyectos",
+  "ctaCv": "Descargar CV",
+  "ctaContact": "Contactar",
+  "stats": {
+    "projects": "proyectos",
+    "languages": "lenguajes de backend",
+    "cicd": "despliegue automatizado",
+    "remoteTitle": "Remoto",
+    "remote": "o presencial en Colombia"
+  }
+}

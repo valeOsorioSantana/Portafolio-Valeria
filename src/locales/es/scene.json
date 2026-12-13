@@ -1,0 +1,33 @@
+{
+  "title": "Portafolio 3D",
+  "subtitle": "escritorio interactivo",
+  "views": {
+    "home": "Vista general",
+    "homeShort": "General",
+    "monitor": "Monitor",
+    "shelf": "Estantería",
+    "desk": "Mesa",
+    "cats": "Gatos"
+  },
+  "hintDrag": "Arrastra para <b>orbitar</b> · rueda para zoom",
+  "hintClick": "Clic en el <b>monitor</b> para entrar al portafolio",
+  "loader": {
+    "loading": "COMPILANDO TU ESCRITORIO…",
+    "ready": "ESCRITORIO LISTO",
+    "start": "START",
+    "tip": "Mejor con ratón · también funciona en móvil",
+    "skip": "Ir directo al portafolio"
+  },
+  "hotspots": {
+    "monitor": "Monitor · Inicio",
+    "about": "Cuadro · Sobre mí",
+    "tower": "Torre PC · Proyectos",
+    "books": "Libros · Habilidades",
+    "notebook": "Cuaderno · Experiencia",
+    "phone": "Teléfono · Contacto"
+  },
+  "noWebgl": {
+    "title": "No se pudo iniciar WebGL",
+    "text": "Prueba en un navegador actualizado con aceleración por hardware."
+  }
+}

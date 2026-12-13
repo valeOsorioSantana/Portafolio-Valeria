@@ -1,0 +1,38 @@
+{
+  "eyebrow": "05 · SOFT SKILLS",
+  "title": "Habilidades blandas",
+  "heading": "Soft skills y su importancia",
+  "text": "El código funciona mejor cuando el equipo trabaja bien alrededor de él. Estas son las habilidades que más cuido al colaborar.",
+  "chartLabel": "Gráfico de radar de habilidades blandas",
+  "items": {
+    "problemSolving": {
+      "name": "Resolución de problemas",
+      "text": "Divido un problema grande en pasos pequeños."
+    },
+    "communication": {
+      "name": "Comunicación efectiva",
+      "text": "Explico decisiones técnicas con claridad."
+    },
+    "teamwork": {
+      "name": "Trabajo en equipo",
+      "text": "Colaboro con áreas técnicas y funcionales."
+    },
+    "learning": {
+      "name": "Aprendizaje continuo",
+      "text": "Aprendo rápido y practico con proyectos."
+    },
+    "adaptability": {
+      "name": "Adaptabilidad",
+      "text": "Me ajusto a nuevos equipos y herramientas."
+    },
+    "ownership": { "name": "Responsabilidad", "text": "Cumplo lo que acuerdo y aviso a tiempo." },
+    "analytical": {
+      "name": "Pensamiento analítico",
+      "text": "Cuestiono supuestos antes de construir."
+    },
+    "proactivity": {
+      "name": "Proactividad",
+      "text": "Propongo mejoras sin esperar a que me las pidan."
+    }
+  }
+}

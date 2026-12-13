@@ -1,0 +1,48 @@
+{
+  "eyebrow": "06 · EXPERIENCIA",
+  "title": "Trayectoria",
+  "items": {
+    "mad": {
+      "date": "11/2026 — 12/2026",
+      "title": "MAD Soluciones Eléctricas",
+      "role": "Proyecto freelance · Frontend, rendimiento y CI/CD",
+      "text": "Landing page en producción con Lighthouse móvil 91/100/100/100, pruebas automatizadas, contenedor y despliegue con GitHub Actions."
+    },
+    "aquicreamos": {
+      "date": "06/2026 — 09/2026",
+      "title": "AquíCreamos / AI Pixel Code",
+      "role": "Desarrolladora Full-Stack · Freelance",
+      "text": "Backend y tablero Kanban de un CRM de leads para dos plataformas (AquíCreamos e IAPixel Code), chatbot conectado a WhatsApp, integraciones con Meta, YouTube y Canva, y sitio traducido a 3 idiomas."
+    },
+    "study": {
+      "date": "03/2026 — actualidad",
+      "title": "Estudio continuo",
+      "role": "Formación y proyectos personales",
+      "text": "Python, Django y Django REST Framework, además de mini proyectos personales para practicar backend, pruebas y despliegue."
+    },
+    "xisti": {
+      "date": "09/2025 — 03/2026",
+      "title": "Xisti",
+      "role": "Desarrolladora Backend · Prácticas",
+      "text": "Backend de una plataforma tipo ride-hailing: JWT, Redis, WebSockets, Wompi, Docker y Jest."
+    },
+    "darkhusky": {
+      "date": "02/2024 — 12/2025",
+      "title": "DarkHusky",
+      "role": "Desarrolladora Backend · Freelance",
+      "text": "Backend de marketplace con arquitectura hexagonal, JWT, PostgreSQL y almacenamiento en la nube."
+    },
+    "ticketlite": {
+      "date": "02/2024 — 09/2025",
+      "title": "TicketLite",
+      "role": "Full Stack · Proyecto académico y personal",
+      "text": "Plataforma de eventos con Spring Boot, PostGIS, entradas con QR y mapas interactivos."
+    },
+    "sena": {
+      "date": "Formación",
+      "title": "SENA · Medellín",
+      "role": "Tecnóloga en Análisis y Desarrollo de Software",
+      "text": "Curso complementario: Desarrollo Frontend Web con React.js (48 horas, 2025). Inglés B1."
+    }
+  }
+}
