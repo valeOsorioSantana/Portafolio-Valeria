@@ -57,8 +57,41 @@ export function SceneContents({ controller: c, onEnter }: Props) {
       return hit.length ? (hit[0]!.object.userData.hot as (typeof HOTSPOTS)[number]['id']) : null
     }
     const desk = () => useAppStore.getState().mode === 'desk'
+    // Pellizco (zoom con dos dedos). Se sigue en `window` para que funcione aunque un dedo caiga
+    // sobre un pin del HUD, que está encima del canvas y se queda con el toque.
+    const touches = new Map<number, { x: number; y: number }>()
+    let pinchDist = 0
+    const fingerDist = () => {
+      const [a, b] = [...touches.values()]
+      return a && b ? Math.hypot(a.x - b.x, a.y - b.y) : 0
+    }
+    const touchDown = (e: PointerEvent) => {
+      if (e.pointerType !== 'touch' || !desk()) return
+      touches.set(e.pointerId, { x: e.clientX, y: e.clientY })
+      if (touches.size === 2) {
+        // empieza el pellizco: se cancela la rotación y lo que siga no cuenta como clic
+        c.dragging = false
+        moved = 1e3
+        pinchDist = fingerDist()
+      }
+    }
+    const touchMove = (e: PointerEvent) => {
+      if (!touches.has(e.pointerId)) return
+      touches.set(e.pointerId, { x: e.clientX, y: e.clientY })
+      if (touches.size >= 2 && desk()) {
+        const d = fingerDist()
+        if (pinchDist > 0 && d > 0) c.pinch(d / pinchDist)
+        pinchDist = d
+      }
+    }
+    const touchEnd = (e: PointerEvent) => {
+      if (!touches.delete(e.pointerId)) return
+      pinchDist = 0
+      // al soltar un dedo del pellizco, el otro no debe orbitar ni abrir nada al levantarse
+      if (touches.size === 1) moved = 1e3
+    }
     const down = (e: PointerEvent) => {
-      if (!desk()) return
+      if (!desk() || touches.size >= 2) return
       c.dragging = true
       moved = 0
       lx = e.clientX
@@ -69,6 +102,7 @@ export function SceneContents({ controller: c, onEnter }: Props) {
       setNdc(e)
       c.tpx = ndc.x
       c.tpy = ndc.y
+      if (touches.size >= 2) return // pellizco en curso: lo gestiona touchMove
       if (c.dragging && desk()) {
         const dx = e.clientX - lx,
           dy = e.clientY - ly
@@ -107,11 +141,21 @@ export function SceneContents({ controller: c, onEnter }: Props) {
     el.addEventListener('pointerdown', down)
     el.addEventListener('pointermove', move)
     el.addEventListener('pointerup', up)
+    el.addEventListener('pointercancel', up)
+    window.addEventListener('pointerdown', touchDown, true)
+    window.addEventListener('pointermove', touchMove, true)
+    window.addEventListener('pointerup', touchEnd, true)
+    window.addEventListener('pointercancel', touchEnd, true)
     el.addEventListener('wheel', wheel, { passive: false })
     return () => {
       el.removeEventListener('pointerdown', down)
       el.removeEventListener('pointermove', move)
       el.removeEventListener('pointerup', up)
+      el.removeEventListener('pointercancel', up)
+      window.removeEventListener('pointerdown', touchDown, true)
+      window.removeEventListener('pointermove', touchMove, true)
+      window.removeEventListener('pointerup', touchEnd, true)
+      window.removeEventListener('pointercancel', touchEnd, true)
       el.removeEventListener('wheel', wheel)
     }
   }, [gl, camera, bundle, c, onEnter])

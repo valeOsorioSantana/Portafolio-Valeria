@@ -85,6 +85,7 @@ body {
 
 /* HUD 3D */
 .hud-panel {
+  touch-action: none; /* un pellizco que empiece sobre un panel no debe hacer zoom a la página */
   background: var(--pn);
   border: 1px solid var(--pn-ln);
   border-radius: 14px;
@@ -167,8 +168,9 @@ body {
   position: absolute;
   left: 0;
   top: 0;
-  pointer-events: auto;
-  cursor: pointer;
+  /* El contenedor incluye la etiqueta (invisible hasta el hover, 160-200 px): no debe capturar toques.
+     Solo el círculo numerado es interactivo, así el resto del canvas responde a arrastre y pellizco. */
+  pointer-events: none;
   display: flex;
   align-items: center;
   gap: 8px;
@@ -176,6 +178,9 @@ body {
   will-change: transform;
 }
 .pin i {
+  pointer-events: auto;
+  cursor: pointer;
+  touch-action: none;
   width: 28px;
   height: 28px;
   border-radius: 50%;

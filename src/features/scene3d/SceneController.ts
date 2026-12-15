@@ -81,6 +81,16 @@ export class SceneController {
     this.s.r = clamp(this.s.r + deltaY * 0.006, 4.5, 14)
   }
 
+  /**
+   * Zoom por pellizco. `scale` = distancia actual entre los dedos / distancia anterior:
+   * > 1 (dedos separándose) acerca la cámara, < 1 (dedos juntándose) la aleja.
+   * Usa el mismo rango que la rueda del mouse (4.5 a 14).
+   */
+  pinch(scale: number) {
+    if (!Number.isFinite(scale) || scale <= 0) return
+    this.s.r = clamp(this.s.r / scale, 4.5, 14)
+  }
+
   dispose() {
     this.tween?.kill()
   }

@@ -9,7 +9,7 @@
     "desk": "Mesa",
     "cats": "Gatos"
   },
-  "hintDrag": "Arrastra para <b>orbitar</b> · rueda para zoom",
+  "hintDrag": "Arrastra para <b>orbitar</b> · rueda o pellizco para zoom",
   "hintClick": "Clic en el <b>monitor</b> para entrar al portafolio",
   "loader": {
     "loading": "COMPILANDO TU ESCRITORIO…",
