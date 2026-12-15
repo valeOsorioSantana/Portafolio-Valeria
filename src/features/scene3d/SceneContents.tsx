@@ -191,6 +191,8 @@ export function SceneContents({ controller: c, onEnter }: Props) {
       s.z + r * Math.sin(ph) * Math.cos(th),
     )
     camera.lookAt(s.x, s.y, s.z)
+    // la proyección de los pines debe usar la cámara de ESTE fotograma (si no, van un cuadro atrasados y tiemblan)
+    camera.updateMatrixWorld()
 
     // hover: escala de hotspots y brillo de la pantalla
     st.hoverMon += ((c.hovered === 'monitor' ? 1 : 0) - st.hoverMon) * 0.12
@@ -213,7 +215,7 @@ export function SceneContents({ controller: c, onEnter }: Props) {
         tmp.set(...h.anchor).project(camera)
         const vis = tmp.z < 1 && Math.abs(tmp.x) < 1.05 && Math.abs(tmp.y) < 1.05
         pin.style.display = vis ? 'flex' : 'none'
-        pin.style.transform = `translate(${(tmp.x * 0.5 + 0.5) * size.width - 14}px,${(-tmp.y * 0.5 + 0.5) * size.height - 14}px)`
+        pin.style.transform = `translate3d(${(tmp.x * 0.5 + 0.5) * size.width - 14}px,${(-tmp.y * 0.5 + 0.5) * size.height - 14}px,0)`
       })
     }
   })
