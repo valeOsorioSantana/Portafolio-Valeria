@@ -38,7 +38,12 @@ export function ContactForm() {
       >
         {t('form.send')}
       </button>
-      <div role="status" className="min-h-[18px] text-[13px] text-ac">
+      {/* En celular no se muestra el aviso "Abriendo WhatsApp…" (WhatsApp ya se abre solo);
+          el mensaje de error de validación sí se mantiene. */}
+      <div
+        role="status"
+        className={`min-h-[18px] text-[13px] text-ac ${status === 'whatsapp' ? 'max-md:hidden' : ''}`}
+      >
         {status !== 'idle' ? t(`status.${status}`) : ''}
       </div>
     </form>
