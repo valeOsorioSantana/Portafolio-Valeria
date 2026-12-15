@@ -24,3 +24,28 @@ Basado 1:1 en `portafolio-boceto/` (BOCETO.md, index.html y capturas).
 - **Datos de contacto** (correo, teléfono, GitHub, LinkedIn): se editan en `config/site.ts`.
 - **Valores del radar de soft skills:** `src/data/softSkills.ts`.
 - **Sin WebGL o móvil limitado:** se entra directo a `/portafolio`; el sitio no depende del 3D.
+
+
+## Despliegue público en Cloudflare Pages
+
+Sitio estático: sin servidor ni variables de entorno. Las rutas (`/portafolio`) funcionan solas
+porque Cloudflare Pages devuelve `index.html` para cualquier ruta sin archivo (modo SPA).
+
+1. Sube los cambios: `git push` (el repositorio ya está en GitHub).
+2. En [dash.cloudflare.com](https://dash.cloudflare.com): **Workers & Pages → Create → Pages →
+   Connect to Git** → elige el repositorio `Portafolio-Valeria` → **Begin setup**.
+3. Configuración del build:
+   - **Production branch:** `main`
+   - **Framework preset:** `None` (o Vite)
+   - **Build command:** `npm run build`
+   - **Build output directory:** `dist`
+   - **Environment variable:** `NODE_VERSION` = `22` (también lo fija `.node-version`)
+4. **Save and Deploy**. Queda en `https://<nombre>.pages.dev`.
+5. Dominio propio: proyecto → **Custom domains → Set up a domain**.
+
+Incluido en `public/` (se publica tal cual): `_headers` (cache y seguridad), `robots.txt`
+(permite indexar) y `favicon.svg`.
+
+Pendiente cuando tengas el dominio final: añadir en `index.html` las etiquetas `og:url` y
+`og:image` con URL absoluta (ej. `https://tudominio.com/images/valeria.png`) para que la vista
+previa al compartir el enlace muestre tu foto.
