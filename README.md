@@ -44,7 +44,7 @@ porque Cloudflare Pages devuelve `index.html` para cualquier ruta sin archivo (m
 5. Dominio propio: proyecto → **Custom domains → Set up a domain**.
 
 Incluido en `public/` (se publica tal cual): `_headers` (cache y seguridad), `robots.txt`
-(permite indexar) y `favicon.svg`.
+(permite indexar) y `favicon.svg`/`favicon.png`.
 
 Pendiente cuando tengas el dominio final: añadir en `index.html` las etiquetas `og:url` y
 `og:image` con URL absoluta (ej. `https://tudominio.com/images/valeria.png`) para que la vista
