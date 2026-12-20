@@ -24,7 +24,7 @@ export function Navbar({ active, progress, onNavigate, onBack }: NavbarProps) {
       aria-label="principal"
       className="sticky top-0 z-[6] border-b border-ln bg-[color-mix(in_srgb,var(--bg)_82%,transparent)] backdrop-blur-[14px]"
     >
-      <div className="mx-auto flex max-w-[1080px] items-center gap-3 px-6 py-3 max-sm:gap-2 max-sm:px-3">
+      <div className="mx-auto flex max-w-[1240px] items-center gap-3 px-6 py-3 max-sm:gap-2 max-sm:px-3">
         {onBack && (
           <button
             type="button"
@@ -32,7 +32,7 @@ export function Navbar({ active, progress, onNavigate, onBack }: NavbarProps) {
             className="cursor-pointer whitespace-nowrap rounded-[10px] border border-[rgba(168,85,247,.3)] bg-[rgba(168,85,247,.1)] px-3 py-2 font-mono text-xs font-semibold text-ac transition hover:bg-[rgba(168,85,247,.18)]"
           >
             <span aria-hidden>←</span>
-            <span className="max-lg:sr-only"> {t('back')}</span>
+            <span className="max-xl:sr-only"> {t('back')}</span>
           </button>
         )}
 
@@ -52,7 +52,7 @@ export function Navbar({ active, progress, onNavigate, onBack }: NavbarProps) {
           </span>
         </a>
 
-        <div className="ml-auto flex min-w-0 items-center gap-0.5 overflow-x-auto">
+        <div className="ml-auto flex min-w-0 items-center gap-0.5 overflow-x-auto [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
           {SECTIONS.filter((s) => s.id !== CTA).map((s) => (
             <a
               key={s.id}
